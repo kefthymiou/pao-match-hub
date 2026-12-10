@@ -555,7 +555,7 @@
     "isoDate": "2026-12-10T17:45:00Z",
     "tv": "",
     "venue": "Europa-Park Stadion",
-    "score": "",
+    "score": "0 - 0",
     "source": "espn-uefa.europa.conf"
   },
   {
@@ -579,7 +579,7 @@
     "isFriendly": false,
     "home": true,
     "isoDate": "2026-12-13T14:00:00Z",
-    "tv": "ΣΚΑΪ",
+    "tv": "ΣΠΟΡFM TV 1",
     "venue": "TELEKOM CENTER ATHENS",
     "score": "",
     "source": "gbl"
