@@ -611,6 +611,19 @@
     "source": "euroleague"
   },
   {
+    "id": "fc-espn-401915616",
+    "team": "FC",
+    "opponent": "Brighton & Hove Albion",
+    "competition": "Conference League",
+    "isFriendly": false,
+    "home": true,
+    "isoDate": "2026-12-17T20:00:00Z",
+    "tv": "",
+    "venue": "Athens Olympic Stadium",
+    "score": "1 - 1",
+    "source": "espn-uefa.europa.conf"
+  },
+  {
     "id": "bc-el-E2026_179",
     "team": "BC",
     "opponent": "Bayern",
