@@ -728,6 +728,19 @@
     "source": "euroleague"
   },
   {
+    "id": "bc-gbl-783DF8AF",
+    "team": "BC",
+    "opponent": "Maroussi",
+    "competition": "Greek Basket League · Round 14",
+    "isFriendly": false,
+    "home": false,
+    "isoDate": "2027-01-10T13:00:00Z",
+    "tv": "",
+    "venue": "Κ.Γ. ΑΜΑΡΟΥΣΙΟΥ",
+    "score": "",
+    "source": "gbl"
+  },
+  {
     "id": "fc-espn-401896702",
     "team": "FC",
     "opponent": "Asteras Tripoli",
@@ -739,20 +752,6 @@
     "venue": "Theodoros Kolokotronis Stadium",
     "score": "",
     "source": "espn-gre.1"
-  },
-  {
-    "id": "bc-gbl-783DF8AF",
-    "team": "BC",
-    "opponent": "Maroussi",
-    "competition": "Greek Basket League · Round 14",
-    "isFriendly": false,
-    "home": false,
-    "isoDate": "2027-01-10T18:00:00Z",
-    "tv": "",
-    "venue": "Κ.Γ. ΑΜΑΡΟΥΣΙΟΥ",
-    "score": "",
-    "source": "gbl",
-    "timeTBC": true
   },
   {
     "id": "bc-el-E2026_218",
@@ -800,12 +799,11 @@
     "competition": "Greek Basket League · Round 15",
     "isFriendly": false,
     "home": true,
-    "isoDate": "2027-01-17T18:00:00Z",
+    "isoDate": "2027-01-17T11:00:00Z",
     "tv": "",
     "venue": "TELEKOM CENTER ATHENS",
     "score": "",
-    "source": "gbl",
-    "timeTBC": true
+    "source": "gbl"
   },
   {
     "id": "bc-el-E2026_231",
